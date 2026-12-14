@@ -192,3 +192,63 @@ Ping Domain Controller
 <img src='Images/Ping-Domain-Controller.png' title='Ping Domain Controller' alt='Ping Domain Controller' />
 
 <br><br><br>
+
+Add User to RDP
+
+<img src='Images/Add-User-To-RDP.png' title='Add User to RDP' alt='Add User to RDP' />
+
+<br><br><br>
+
+User Cmd Prompt
+
+<img src='Images/User-Cmd-Prompt.png' title='User Cmd Prompt' alt='User Cmd Prompt' />
+
+<br><br><br>
+
+Create GPO
+
+<img src='Images/Create-GPO.png' title='Create GPO' alt='Create GPO' />
+
+<br><br><br>
+
+GPO Initial Settings
+
+<img src='Images/GPO-Initial-Settings.png' title='GPO Initial Settings' alt='GPO Initial Settings' />
+
+<br><br><br>
+
+Setting Up GPO
+
+<img src='Images/Setting-Up-GPO.png' title='Setting Up GPO' alt='Setting Up GPO' />
+
+<br><br><br>
+
+GPO Updated Settings
+
+<img src='Images/GPO-Updated-Settings.png' title='GPO Updated Settings' alt='GPO Updated Settings' />
+
+<br><br><br>
+
+Linking GPO
+
+<img src='Images/Linking-GPO.png' title='Linking GPO' alt='Linking GPO' />
+
+<br><br><br>
+
+GPO Linked
+
+<img src='Images/GPO-Linked.png' title='GPO Linked' alt='GPO Linked' />
+
+<br><br><br>
+
+Add Domain Computers
+
+<img src='Images/Add-Domain-Computers.png' title='Add Domain Computers' alt='Add Domain Computers' />
+
+<br><br><br>
+
+User Cmd Prompt Disabled
+
+<img src='Images/User-Cmd-Prompt-Disabled.png' title='User Cmd Prompt Disabled' alt='User Cmd Prompt Disabled' />
+
+<br><br><br>
